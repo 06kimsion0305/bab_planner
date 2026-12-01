@@ -9,3 +9,8 @@
 flutter pub get
 flutter run
 ```
+
+## 참고사항
+
+```보안으로 api를 넣는 파일은 따로 삭제된 상태입니다.
+```
